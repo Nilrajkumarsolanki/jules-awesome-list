@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VOXO Translator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>VOXO Translator</h1>
+        <button id="settings-btn" class="icon-btn"><i class="material-icons">settings</i></button>
+    </header>
+
+    <main>
+        <div class="translator-container">
+            <div class="language-bar">
+                <select id="source-lang">
+                    <option value="en">Loading...</option>
+                </select>
+                <button id="swap-lang-btn" class="icon-btn"><i class="material-icons">swap_horiz</i></button>
+                <select id="target-lang">
+                    <option value="es">Loading...</option>
+                </select>
+            </div>
+            <div class="text-container">
+                <div class="text-wrapper">
+                    <textarea id="source-text" placeholder="Enter text"></textarea>
+                    <div class="text-actions">
+                        <button id="voice-input-btn" class="icon-btn"><i class="material-icons">mic</i></button>
+                    </div>
+                </div>
+                <div class="text-wrapper">
+                    <textarea id="target-text" placeholder="Translation" readonly></textarea>
+                    <div class="text-actions">
+                        <button id="speak-btn" class="icon-btn"><i class="material-icons">volume_up</i></button>
+                        <button id="copy-btn" class="icon-btn"><i class="material-icons">content_copy</i></button>
+                        <button id="share-btn" class="icon-btn"><i class="material-icons">share</i></button>
+                    </div>
+                </div>
+            </div>
+            <button id="translate-btn">Translate</button>
+        </div>
+
+        <div class="history-container">
+            <h2>History</h2>
+            <ul id="history-list">
+                <!-- AD INTEGRATION: Replace this list item's content with your AdSense native ad code. -->
+                <li class="ad-placeholder-native">
+                    <div class="ad-label">Ad</div>
+                    <div class="ad-content">
+                        <p>This is a native ad placeholder.</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </main>
+
+    <!-- AD INTEGRATION: Replace the contents of this div with your AdSense banner ad code. -->
+    <div class="ad-placeholder-banner">
+        <div class="ad-label">Ad</div>
+        <p>Banner Ad Placeholder</p>
+    </div>
+
+    <!-- AD INTEGRATION: The script will show this container. Place your AdSense interstitial ad display logic inside the 'ad-content' div. -->
+    <div id="interstitial-ad" class="ad-placeholder-interstitial" style="display: none;">
+        <div class="ad-content">
+            <p>Interstitial Ad Placeholder</p>
+            <button id="close-interstitial-btn">Close</button>
+        </div>
+    </div>
+
+    <!-- Settings Modal -->
+    <div id="settings-modal" style="display: none;">
+        <div class="modal-content">
+            <h2>Settings</h2>
+            <div class="setting-item">
+                <label for="theme-switcher">Theme:</label>
+                <button id="theme-switcher">Toggle Dark Mode</button>
+            </div>
+            <div class="setting-item">
+                <a href="privacy.html" target="_blank">Privacy Policy</a>
+            </div>
+             <div class="setting-item">
+                <label>Premium Voices:</label>
+                <button id="unlock-voices-btn">Unlock via Rewarded Ad</button>
+            </div>
+            <button id="close-settings-btn">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
