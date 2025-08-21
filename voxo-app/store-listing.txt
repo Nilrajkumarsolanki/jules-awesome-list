@@ -1,0 +1,25 @@
+**App Title:**
+VOXO Translator - Voice & Text
+
+**Short Description (80 characters max):**
+Fast and easy voice and text translator with offline history and dark mode.
+
+**Full Description:**
+
+Translate the world with VOXO Translator, the complete and easy-to-use translation app for your device. Whether you're traveling, studying, or just need to communicate with someone in a different language, VOXO has you covered.
+
+**Key Features:**
+
+*   **Instant Translation:** Translate between dozens of languages with high accuracy.
+*   **Voice Translation:** Simply speak into your device and get an instant voice translation. Perfect for real-time conversations.
+*   **Text Translation:** Type or paste any text for a quick and reliable translation.
+*   **Offline History:** All your translations are saved automatically on your device. Access your history anytime, even without an internet connection.
+*   **Copy & Share:** Easily copy your translated text or share it with friends and colleagues through your favorite apps.
+*   **Modern, Clean Interface:** Our user-friendly design makes translation simple and intuitive.
+*   **Dark Mode:** Switch to a sleek dark theme for comfortable use in low-light conditions.
+*   **Installable App:** As a Progressive Web App (PWA), you can add VOXO to your home screen for easy access, just like a native app.
+
+Download VOXO Translator today and break down language barriers!
+
+---
+**Note on Privacy:** We respect your privacy. Voice and text inputs are used only for translation purposes and are not stored. Your translation history is saved only on your own device. Please see our full Privacy Policy inside the app for more details.
